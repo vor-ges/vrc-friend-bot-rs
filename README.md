@@ -6,4 +6,4 @@
 
 [日本語](README.ja.md)
 
-This repository is rust version of vrc-friend-bot (https://github.com/vor-ges/vrc-friend-bot).
+This repository is rust version of [vrc-friend-bot](https://github.com/vor-ges/vrc-friend-bot).
